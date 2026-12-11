@@ -1,0 +1,1716 @@
+{
+  "version": 1,
+  "commit": "176fa32e8688d387eb079cca9039c1f5de8315d6",
+  "fecha": "2026-12-11T19:09:05.917Z",
+  "modelo": {
+    "principal": "claude-sonnet-5-5",
+    "ligero": "claude-haiku-5-5"
+  },
+  "instrucciones": "ca6aa6ceceeb9758",
+  "trozos": [
+    {
+      "archivo": "apps/api/src/app.module.ts",
+      "desde": 1,
+      "hasta": 48,
+      "hash": "44e09d79d27d11dc"
+    },
+    {
+      "archivo": "apps/api/src/asignaciones/asignaciones.controller.ts",
+      "desde": 1,
+      "hasta": 79,
+      "hash": "94d2503d9f650a6f"
+    },
+    {
+      "archivo": "apps/api/src/asignaciones/asignaciones.module.ts",
+      "desde": 1,
+      "hasta": 13,
+      "hash": "d2b65b9e6ad7e241"
+    },
+    {
+      "archivo": "apps/api/src/asignaciones/asignaciones.service.ts",
+      "desde": 1,
+      "hasta": 270,
+      "hash": "844fa2524af67724"
+    },
+    {
+      "archivo": "apps/api/src/asignaciones/dto/scan-qr.dto.ts",
+      "desde": 1,
+      "hasta": 16,
+      "hash": "066e0097c9ec001a"
+    },
+    {
+      "archivo": "apps/api/src/auditoria/auditoria.controller.ts",
+      "desde": 1,
+      "hasta": 30,
+      "hash": "d5f2c5748de4286c"
+    },
+    {
+      "archivo": "apps/api/src/auditoria/auditoria.interceptor.ts",
+      "desde": 1,
+      "hasta": 76,
+      "hash": "3698d1ff0aa3b2a0"
+    },
+    {
+      "archivo": "apps/api/src/auditoria/auditoria.module.ts",
+      "desde": 1,
+      "hasta": 19,
+      "hash": "5b75450c31b1f916"
+    },
+    {
+      "archivo": "apps/api/src/auditoria/auditoria.service.ts",
+      "desde": 1,
+      "hasta": 57,
+      "hash": "93806d374530f166"
+    },
+    {
+      "archivo": "apps/api/src/auth/auth.controller.ts",
+      "desde": 1,
+      "hasta": 21,
+      "hash": "f906ad14c4701439"
+    },
+    {
+      "archivo": "apps/api/src/auth/auth.module.ts",
+      "desde": 1,
+      "hasta": 26,
+      "hash": "c595e0d6bbd2673a"
+    },
+    {
+      "archivo": "apps/api/src/auth/auth.service.ts",
+      "desde": 1,
+      "hasta": 73,
+      "hash": "8aa5e62a6b8a397c"
+    },
+    {
+      "archivo": "apps/api/src/auth/decorators/roles.decorator.ts",
+      "desde": 1,
+      "hasta": 5,
+      "hash": "0f9916ae0a4f28ae"
+    },
+    {
+      "archivo": "apps/api/src/auth/dto/login.dto.ts",
+      "desde": 1,
+      "hasta": 11,
+      "hash": "cb3f304f7ed208b9"
+    },
+    {
+      "archivo": "apps/api/src/auth/guards/jwt-auth.guard.ts",
+      "desde": 1,
+      "hasta": 6,
+      "hash": "86f01fc8f2c8dc7a"
+    },
+    {
+      "archivo": "apps/api/src/auth/guards/roles.guard.ts",
+      "desde": 1,
+      "hasta": 23,
+      "hash": "0521d2a4367fd680"
+    },
+    {
+      "archivo": "apps/api/src/auth/jwt.strategy.ts",
+      "desde": 1,
+      "hasta": 26,
+      "hash": "a5a1779456e93ff7"
+    },
+    {
+      "archivo": "apps/api/src/capturas/capturas.controller.ts",
+      "desde": 1,
+      "hasta": 35,
+      "hash": "48c10e7891fb1d21"
+    },
+    {
+      "archivo": "apps/api/src/capturas/capturas.module.ts",
+      "desde": 1,
+      "hasta": 13,
+      "hash": "c66bfca2629e9f7f"
+    },
+    {
+      "archivo": "apps/api/src/capturas/capturas.service.ts",
+      "desde": 1,
+      "hasta": 158,
+      "hash": "5bfe183312788a72"
+    },
+    {
+      "archivo": "apps/api/src/capturas/dto/create-captura.dto.ts",
+      "desde": 1,
+      "hasta": 15,
+      "hash": "398bb5a5f9381d15"
+    },
+    {
+      "archivo": "apps/api/src/catalogos/actividades-indirectas.controller.ts",
+      "desde": 1,
+      "hasta": 66,
+      "hash": "e78e32641d8aa967"
+    },
+    {
+      "archivo": "apps/api/src/catalogos/actividades-indirectas.service.ts",
+      "desde": 1,
+      "hasta": 74,
+      "hash": "ca1f76418d2c6e67"
+    },
+    {
+      "archivo": "apps/api/src/catalogos/areas.controller.ts",
+      "desde": 1,
+      "hasta": 52,
+      "hash": "877734500dcbbdc8"
+    },
+    {
+      "archivo": "apps/api/src/catalogos/areas.service.ts",
+      "desde": 1,
+      "hasta": 43,
+      "hash": "6d633e15591a2cfb"
+    },
+    {
+      "archivo": "apps/api/src/catalogos/catalogos.module.ts",
+      "desde": 1,
+      "hasta": 30,
+      "hash": "b71ba83fca4a241b"
+    },
+    {
+      "archivo": "apps/api/src/catalogos/dto/create-area.dto.ts",
+      "desde": 1,
+      "hasta": 16,
+      "hash": "92b9ebcd7c5857dd"
+    },
+    {
+      "archivo": "apps/api/src/catalogos/dto/create-estandar.dto.ts",
+      "desde": 1,
+      "hasta": 17,
+      "hash": "cf1c2379c4d359ea"
+    },
+    {
+      "archivo": "apps/api/src/catalogos/dto/create-modelo.dto.ts",
+      "desde": 1,
+      "hasta": 16,
+      "hash": "465fb46df4e64c83"
+    },
+    {
+      "archivo": "apps/api/src/catalogos/dto/create-subtarea.dto.ts",
+      "desde": 1,
+      "hasta": 19,
+      "hash": "f2b09de92b43cadd"
+    },
+    {
+      "archivo": "apps/api/src/catalogos/dto/update-area.dto.ts",
+      "desde": 1,
+      "hasta": 16,
+      "hash": "0fe6d1d6af96d285"
+    },
+    {
+      "archivo": "apps/api/src/catalogos/dto/update-estandar.dto.ts",
+      "desde": 1,
+      "hasta": 12,
+      "hash": "a04b491a3b42143d"
+    },
+    {
+      "archivo": "apps/api/src/catalogos/dto/update-modelo.dto.ts",
+      "desde": 1,
+      "hasta": 16,
+      "hash": "16f9481ec361dc32"
+    },
+    {
+      "archivo": "apps/api/src/catalogos/dto/update-subtarea.dto.ts",
+      "desde": 1,
+      "hasta": 20,
+      "hash": "89affd0a04afa8fe"
+    },
+    {
+      "archivo": "apps/api/src/catalogos/estandares.controller.ts",
+      "desde": 1,
+      "hasta": 69,
+      "hash": "f62c93f146640f13"
+    },
+    {
+      "archivo": "apps/api/src/catalogos/estandares.service.ts",
+      "desde": 1,
+      "hasta": 150,
+      "hash": "e00c77d806d5a86a"
+    },
+    {
+      "archivo": "apps/api/src/catalogos/modelos.controller.ts",
+      "desde": 1,
+      "hasta": 52,
+      "hash": "d96bb5ab2f8c7992"
+    },
+    {
+      "archivo": "apps/api/src/catalogos/modelos.service.ts",
+      "desde": 1,
+      "hasta": 37,
+      "hash": "aed7a2f674c55966"
+    },
+    {
+      "archivo": "apps/api/src/catalogos/subtareas.controller.ts",
+      "desde": 1,
+      "hasta": 52,
+      "hash": "7f4a78132c8acbb7"
+    },
+    {
+      "archivo": "apps/api/src/catalogos/subtareas.service.ts",
+      "desde": 1,
+      "hasta": 43,
+      "hash": "74b00b40363761b4"
+    },
+    {
+      "archivo": "apps/api/src/empleados/empleados.controller.ts",
+      "desde": 1,
+      "hasta": 66,
+      "hash": "5af0571e8d7d83c2"
+    },
+    {
+      "archivo": "apps/api/src/empleados/empleados.module.ts",
+      "desde": 1,
+      "hasta": 13,
+      "hash": "b804eba5f29e13ad"
+    },
+    {
+      "archivo": "apps/api/src/empleados/empleados.service.ts",
+      "desde": 1,
+      "hasta": 588,
+      "hash": "bd3491deba303eea"
+    },
+    {
+      "archivo": "apps/api/src/empleados/mail.service.ts",
+      "desde": 1,
+      "hasta": 406,
+      "hash": "80c9ad49a755e47e"
+    },
+    {
+      "archivo": "apps/api/src/empleados/vita-sync.service.ts",
+      "desde": 1,
+      "hasta": 295,
+      "hash": "5da22fc731cda2f4"
+    },
+    {
+      "archivo": "apps/api/src/limpieza/limpieza.module.ts",
+      "desde": 1,
+      "hasta": 8,
+      "hash": "e9963fe02562ea60"
+    },
+    {
+      "archivo": "apps/api/src/limpieza/limpieza.service.ts",
+      "desde": 1,
+      "hasta": 196,
+      "hash": "9fa306f4d4b2d322"
+    },
+    {
+      "archivo": "apps/api/src/main.ts",
+      "desde": 1,
+      "hasta": 40,
+      "hash": "65948f538b6d0661"
+    },
+    {
+      "archivo": "apps/api/src/metricas/metricas-sse.service.ts",
+      "desde": 1,
+      "hasta": 30,
+      "hash": "bf0f346aae48474d"
+    },
+    {
+      "archivo": "apps/api/src/metricas/metricas.controller.ts",
+      "desde": 1,
+      "hasta": 57,
+      "hash": "b363d22d762f8639"
+    },
+    {
+      "archivo": "apps/api/src/metricas/metricas.module.ts",
+      "desde": 1,
+      "hasta": 14,
+      "hash": "30a67bcd3663e118"
+    },
+    {
+      "archivo": "apps/api/src/metricas/metricas.service.ts",
+      "desde": 1,
+      "hasta": 244,
+      "hash": "a66794a31d76d8cf"
+    },
+    {
+      "archivo": "apps/api/src/prisma/prisma.module.ts",
+      "desde": 1,
+      "hasta": 10,
+      "hash": "14d19dcd7848e4d1"
+    },
+    {
+      "archivo": "apps/api/src/prisma/prisma.service.ts",
+      "desde": 1,
+      "hasta": 17,
+      "hash": "5e035896b6712f04"
+    },
+    {
+      "archivo": "apps/api/src/rechazos/rechazos.controller.ts",
+      "desde": 1,
+      "hasta": 39,
+      "hash": "c361d47b4e142457"
+    },
+    {
+      "archivo": "apps/api/src/rechazos/rechazos.module.ts",
+      "desde": 1,
+      "hasta": 13,
+      "hash": "3bb13c7495d122b4"
+    },
+    {
+      "archivo": "apps/api/src/rechazos/rechazos.service.ts",
+      "desde": 1,
+      "hasta": 111,
+      "hash": "905baa079c758675"
+    },
+    {
+      "archivo": "apps/api/src/seed-empleados-test.ts",
+      "desde": 1,
+      "hasta": 86,
+      "hash": "f03808a8c76dec66"
+    },
+    {
+      "archivo": "apps/api/src/seed.ts",
+      "desde": 1,
+      "hasta": 288,
+      "hash": "1866236568e8bd0d"
+    },
+    {
+      "archivo": "apps/api/src/usuarios/dto/create-usuario.dto.ts",
+      "desde": 1,
+      "hasta": 29,
+      "hash": "6c71fc5325eeb979"
+    },
+    {
+      "archivo": "apps/api/src/usuarios/dto/update-usuario.dto.ts",
+      "desde": 1,
+      "hasta": 30,
+      "hash": "34d171ff1b470711"
+    },
+    {
+      "archivo": "apps/api/src/usuarios/usuarios.controller.ts",
+      "desde": 1,
+      "hasta": 50,
+      "hash": "c72041c323c33ae4"
+    },
+    {
+      "archivo": "apps/api/src/usuarios/usuarios.module.ts",
+      "desde": 1,
+      "hasta": 11,
+      "hash": "8258a9848795799b"
+    },
+    {
+      "archivo": "apps/api/src/usuarios/usuarios.service.ts",
+      "desde": 1,
+      "hasta": 75,
+      "hash": "36a49768e8eb6ed2"
+    },
+    {
+      "archivo": "apps/web/app.js",
+      "desde": 1,
+      "hasta": 132,
+      "hash": "9df9e1ddfa883e84"
+    },
+    {
+      "archivo": "apps/web/middleware/auth.js",
+      "desde": 1,
+      "hasta": 23,
+      "hash": "6cb57ad639ff0a6a"
+    },
+    {
+      "archivo": "apps/web/public/js/main.js",
+      "desde": 1,
+      "hasta": 465,
+      "hash": "bcf1c5cd4a06910d"
+    },
+    {
+      "archivo": "apps/web/routes/admin.js",
+      "desde": 1,
+      "hasta": 1112,
+      "hash": "4611f04a08062564"
+    },
+    {
+      "archivo": "apps/web/routes/auth.js",
+      "desde": 1,
+      "hasta": 114,
+      "hash": "7a65ecfbedefb086"
+    },
+    {
+      "archivo": "apps/web/routes/consultor.js",
+      "desde": 1,
+      "hasta": 82,
+      "hash": "f1d6c0236f783498"
+    },
+    {
+      "archivo": "apps/web/routes/encargado.js",
+      "desde": 1,
+      "hasta": 518,
+      "hash": "65180baef88af15b"
+    },
+    {
+      "archivo": "packages/shared/src/index.ts",
+      "desde": 1,
+      "hasta": 3,
+      "hash": "34dd5673575cfeec"
+    }
+  ],
+  "secciones": {
+    "arquitectura/contenedores.md": {
+      "Vista general": [
+        "infra/docker/docker-compose.tunnel.yml",
+        "infra/docker/docker-compose.yml"
+      ],
+      "Contenedores": [
+        "README.md",
+        "infra/docker/Dockerfile",
+        "infra/docker/Dockerfile.web",
+        "infra/docker/docker-compose.tunnel.yml",
+        "infra/docker/docker-compose.yml",
+        "infra/docker/nginx/nginx.conf"
+      ],
+      "Imágenes": [
+        "README.md",
+        "apps/web/app.js",
+        "infra/docker/Dockerfile",
+        "infra/docker/Dockerfile.web",
+        "infra/docker/docker-compose.yml",
+        "infra/docker/entrypoint.sh"
+      ],
+      "Comunicación entre contenedores": [
+        "apps/api/src/empleados/empleados.controller.ts",
+        "apps/api/src/empleados/vita-sync.service.ts",
+        "infra/docker/docker-compose.tunnel.yml",
+        "infra/docker/docker-compose.yml",
+        "infra/docker/nginx/nginx.conf"
+      ],
+      "Almacenamiento": [
+        "infra/docker/docker-compose.yml",
+        "scripts/backup_pg.sh",
+        "scripts/restore_pg.sh"
+      ],
+      "Tiempo real": [
+        "infra/docker/nginx/nginx.conf"
+      ],
+      "Despliegue": [
+        "README.md",
+        "scripts/deploy_smart.sh"
+      ]
+    },
+    "arquitectura/contexto.md": {
+      "": [
+        "README.md"
+      ],
+      "Usuarios": [
+        "apps/api/prisma/schema.prisma"
+      ],
+      "Componentes internos": [
+        "apps/api/prisma/schema.prisma",
+        "apps/api/src/main.ts",
+        "apps/web/app.js",
+        "apps/web/routes/admin.js",
+        "package.json",
+        "packages/shared/src/index.ts",
+        "scripts/backup_pg.sh",
+        "scripts/deploy_smart.sh",
+        "scripts/restore_pg.sh",
+        "scripts/sql/seed_estandares.sql"
+      ],
+      "Sistemas externos": [
+        "apps/api/src/empleados/empleados.controller.ts",
+        "apps/api/src/empleados/vita-sync.service.ts",
+        "infra/docker/docker-compose.tunnel.yml"
+      ],
+      "Puntos de entrada": [
+        "apps/api/src/main.ts",
+        "apps/api/src/seed-empleados-test.ts",
+        "apps/api/src/seed.ts",
+        "apps/web/app.js",
+        "packages/shared/src/index.ts",
+        "scripts/backup_pg.sh",
+        "scripts/deploy_smart.sh",
+        "scripts/restore_pg.sh",
+        "scripts/sql/seed_estandares.sql"
+      ],
+      "Cifras del sistema": [
+        "apps/api/prisma/schema.prisma",
+        "apps/api/src/metricas/metricas.service.spec.ts",
+        "apps/api/src/rechazos/rechazos.service.spec.ts",
+        "apps/web/app.js"
+      ],
+      "Código sin uso": [
+        "apps/api/src/main.ts",
+        "apps/web/app.js",
+        "apps/web/views/usuarios.js",
+        "packages/shared/src/constants/horarios.ts",
+        "packages/shared/src/constants/index.ts",
+        "packages/shared/src/index.ts",
+        "packages/shared/src/types/asignacion.dto.ts",
+        "packages/shared/src/types/captura.dto.ts",
+        "packages/shared/src/types/empleado.dto.ts",
+        "packages/shared/src/types/estandar.dto.ts",
+        "packages/shared/src/types/index.ts",
+        "packages/shared/src/types/metrica.dto.ts",
+        "packages/shared/src/types/role.enum.ts"
+      ]
+    },
+    "arquitectura/datos.md": {
+      "": [
+        "apps/api/prisma/schema.prisma"
+      ],
+      "Catálogos": [
+        "apps/api/prisma/schema.prisma"
+      ],
+      "Personas y acceso": [
+        "apps/api/prisma/schema.prisma"
+      ],
+      "Operación": [
+        "apps/api/prisma/schema.prisma"
+      ],
+      "Histórico": [
+        "apps/api/prisma/schema.prisma"
+      ],
+      "Trazabilidad": [
+        "apps/api/prisma/schema.prisma"
+      ],
+      "Relaciones y reglas de borrado": [
+        "apps/api/prisma/migrations/20260219170809_init/migration.sql",
+        "apps/api/prisma/migrations/20260421000000_sprint_abril_2026/migration.sql"
+      ],
+      "Enumeraciones": [
+        "apps/api/prisma/schema.prisma"
+      ],
+      "Claves únicas": [
+        "apps/api/prisma/schema.prisma"
+      ]
+    },
+    "arquitectura/transversales.md": {
+      "Autenticación": [
+        "apps/api/src/auth/auth.controller.ts",
+        "apps/api/src/auth/auth.module.ts",
+        "apps/api/src/auth/auth.service.ts",
+        "apps/api/src/auth/guards/jwt-auth.guard.ts",
+        "apps/web/app.js",
+        "apps/web/routes/auth.js"
+      ],
+      "Permisos": [
+        "apps/api/src/auth/guards/roles.guard.ts",
+        "apps/web/middleware/auth.js",
+        "apps/web/routes/auth.js"
+      ],
+      "Errores": [
+        "apps/api/src/auth/auth.service.ts",
+        "apps/web/routes/auth.js"
+      ],
+      "Configuración": [
+        "apps/api/src/app.module.ts",
+        "apps/api/src/auth/auth.module.ts",
+        "apps/api/src/auth/auth.service.ts",
+        "apps/web/app.js",
+        "apps/web/routes/auth.js"
+      ],
+      "Logs": [
+        "apps/web/routes/auth.js"
+      ]
+    },
+    "componentes/api-principal-nestjs.md": {
+      "Responsabilidad": [
+        "apps/api/src/app.module.ts",
+        "apps/api/src/main.ts"
+      ],
+      "Módulos que compone": [
+        "apps/api/src/app.module.ts"
+      ],
+      "Entradas": [
+        "apps/api/src/app.module.ts"
+      ],
+      "Salidas": [
+        "apps/api/src/app.module.ts"
+      ],
+      "Registro de logs según NODE_ENV": [
+        "apps/api/src/app.module.ts"
+      ],
+      "Configuración global": [
+        "apps/api/src/app.module.ts"
+      ],
+      "Dependencias": [
+        "apps/api/src/app.module.ts"
+      ],
+      "Dónde vive": [
+        "apps/api/jest.config.js",
+        "apps/api/src/app.module.ts",
+        "apps/api/src/main.ts",
+        "apps/api/src/metricas/metricas.service.spec.ts",
+        "apps/api/src/rechazos/rechazos.service.spec.ts"
+      ],
+      "Seguridad": [
+        "apps/api/src/app.module.ts"
+      ]
+    },
+    "componentes/aplicacion-web-express-y-ejs.md": {
+      "Dónde vive": [
+        "apps/web/app.js",
+        "apps/web/middleware/auth.js",
+        "apps/web/routes/admin.js",
+        "apps/web/routes/auth.js",
+        "apps/web/routes/consultor.js",
+        "apps/web/routes/encargado.js"
+      ],
+      "Entradas": [
+        "apps/web/app.js",
+        "apps/web/routes/admin.js",
+        "apps/web/routes/auth.js",
+        "apps/web/routes/consultor.js",
+        "apps/web/routes/encargado.js"
+      ],
+      "Salidas": [
+        "apps/web/app.js",
+        "apps/web/middleware/auth.js",
+        "apps/web/routes/admin.js",
+        "apps/web/routes/auth.js",
+        "apps/web/routes/consultor.js",
+        "apps/web/routes/encargado.js"
+      ],
+      "Dependencias": [
+        "apps/web/app.js",
+        "apps/web/routes/admin.js",
+        "apps/web/routes/auth.js",
+        "apps/web/routes/consultor.js"
+      ],
+      "Mecanismo de sesión y acceso": [
+        "apps/web/app.js",
+        "apps/web/routes/auth.js"
+      ],
+      "Control de acceso por ruta": [
+        "apps/web/middleware/auth.js",
+        "apps/web/routes/admin.js",
+        "apps/web/routes/auth.js",
+        "apps/web/routes/consultor.js",
+        "apps/web/routes/encargado.js"
+      ],
+      "Rutas que el componente sirve": [
+        "apps/web/routes/admin.js",
+        "apps/web/routes/auth.js",
+        "apps/web/routes/consultor.js",
+        "apps/web/routes/encargado.js"
+      ],
+      "Límites": [
+        "apps/web/app.js",
+        "apps/web/routes/admin.js",
+        "apps/web/routes/encargado.js"
+      ]
+    },
+    "componentes/asignaciones.md": {
+      "Responsabilidad": [
+        "apps/api/src/asignaciones/asignaciones.service.ts"
+      ],
+      "Ubicación": [
+        "apps/api/src/asignaciones/asignaciones.controller.ts",
+        "apps/api/src/asignaciones/asignaciones.module.ts",
+        "apps/api/src/asignaciones/asignaciones.service.ts",
+        "apps/api/src/asignaciones/dto/scan-qr.dto.ts"
+      ],
+      "Entradas": [
+        "apps/api/src/asignaciones/asignaciones.controller.ts",
+        "apps/api/src/asignaciones/asignaciones.service.ts",
+        "apps/api/src/asignaciones/dto/scan-qr.dto.ts"
+      ],
+      "Salidas": [
+        "apps/api/src/asignaciones/asignaciones.service.ts"
+      ],
+      "Reglas de escritura": [
+        "apps/api/src/asignaciones/asignaciones.service.ts",
+        "apps/api/src/limpieza/limpieza.service.ts"
+      ],
+      "Dependencias": [
+        "apps/api/src/asignaciones/asignaciones.module.ts",
+        "apps/api/src/asignaciones/dto/scan-qr.dto.ts",
+        "apps/api/src/empleados/empleados.service.ts",
+        "apps/api/src/prisma/prisma.service.ts"
+      ],
+      "Límites": [
+        "apps/api/src/asignaciones/asignaciones.service.ts",
+        "apps/api/src/metricas/metricas.service.spec.ts",
+        "apps/api/src/rechazos/rechazos.service.spec.ts"
+      ]
+    },
+    "componentes/auditoria.md": {
+      "Dónde vive": [
+        "apps/api/src/auditoria/auditoria.controller.ts",
+        "apps/api/src/auditoria/auditoria.interceptor.ts",
+        "apps/api/src/auditoria/auditoria.module.ts",
+        "apps/api/src/auditoria/auditoria.service.ts"
+      ],
+      "Entradas": [
+        "apps/api/src/auditoria/auditoria.controller.ts",
+        "apps/api/src/auditoria/auditoria.interceptor.ts",
+        "apps/api/src/auditoria/auditoria.module.ts"
+      ],
+      "Salidas": [
+        "apps/api/src/auditoria/auditoria.interceptor.ts",
+        "apps/api/src/auditoria/auditoria.service.ts"
+      ],
+      "Reglas de la consulta": [
+        "apps/api/src/auditoria/auditoria.controller.ts",
+        "apps/api/src/auditoria/auditoria.service.ts"
+      ],
+      "Acceso": [
+        "apps/api/src/auditoria/auditoria.controller.ts"
+      ],
+      "Tabla derivada de la URL": [
+        "apps/api/src/auditoria/auditoria.interceptor.ts"
+      ],
+      "Dependencias": [
+        "apps/api/src/auditoria/auditoria.controller.ts",
+        "apps/api/src/auditoria/auditoria.interceptor.ts",
+        "apps/api/src/auditoria/auditoria.module.ts",
+        "apps/api/src/auditoria/auditoria.service.ts"
+      ],
+      "Límites": [
+        "apps/api/src/auditoria/auditoria.interceptor.ts",
+        "apps/api/src/auditoria/auditoria.service.ts"
+      ]
+    },
+    "componentes/autenticacion-y-autorizacion.md": {
+      "Responsabilidad": [
+        "apps/api/src/auth/auth.service.ts"
+      ],
+      "Dónde vive": [
+        "apps/api/src/auth/auth.controller.ts",
+        "apps/api/src/auth/auth.module.ts",
+        "apps/api/src/auth/auth.service.ts",
+        "apps/api/src/auth/decorators/roles.decorator.ts",
+        "apps/api/src/auth/dto/login.dto.ts",
+        "apps/api/src/auth/guards/jwt-auth.guard.ts",
+        "apps/api/src/auth/guards/roles.guard.ts",
+        "apps/api/src/auth/jwt.strategy.ts"
+      ],
+      "Entradas y salidas": [
+        "apps/api/src/auth/auth.controller.ts",
+        "apps/api/src/auth/auth.service.ts",
+        "apps/api/src/auth/dto/login.dto.ts",
+        "apps/api/src/auth/jwt.strategy.ts"
+      ],
+      "Flujo de tokens": [
+        "apps/api/src/auth/auth.service.ts",
+        "apps/api/src/auth/jwt.strategy.ts"
+      ],
+      "Roles y guardas": [
+        "apps/api/src/auth/decorators/roles.decorator.ts",
+        "apps/api/src/auth/guards/jwt-auth.guard.ts",
+        "apps/api/src/auth/guards/roles.guard.ts"
+      ],
+      "Dependencias": [
+        "apps/api/src/auth/auth.module.ts",
+        "apps/api/src/auth/auth.service.ts"
+      ],
+      "Límites del componente": [
+        "apps/api/src/auth/auth.controller.ts",
+        "apps/api/src/auth/auth.service.ts",
+        "apps/api/src/auth/dto/login.dto.ts",
+        "apps/api/src/auth/jwt.strategy.ts"
+      ]
+    },
+    "componentes/capturas-y-rechazos.md": {
+      "Dónde vive": [
+        "apps/api/src/capturas/capturas.controller.ts",
+        "apps/api/src/capturas/capturas.module.ts",
+        "apps/api/src/rechazos/rechazos.controller.ts",
+        "apps/api/src/rechazos/rechazos.service.spec.ts"
+      ],
+      "Endpoints": [
+        "apps/api/src/capturas/capturas.controller.ts",
+        "apps/api/src/rechazos/rechazos.controller.ts"
+      ],
+      "Entradas": [
+        "apps/api/src/capturas/capturas.controller.ts",
+        "apps/api/src/capturas/dto/create-captura.dto.ts",
+        "apps/api/src/rechazos/rechazos.controller.ts"
+      ],
+      "Dependencias": [
+        "apps/api/src/capturas/capturas.controller.ts",
+        "apps/api/src/capturas/capturas.module.ts",
+        "apps/api/src/metricas/metricas.module.ts",
+        "apps/api/src/rechazos/rechazos.controller.ts"
+      ],
+      "Exportación del módulo": [
+        "apps/api/src/capturas/capturas.module.ts"
+      ]
+    },
+    "componentes/catalogos.md": {
+      "Dónde vive": [
+        "apps/api/src/catalogos/actividades-indirectas.controller.ts",
+        "apps/api/src/catalogos/areas.controller.ts",
+        "apps/api/src/catalogos/estandares.controller.ts",
+        "apps/api/src/catalogos/modelos.controller.ts",
+        "apps/api/src/catalogos/subtareas.controller.ts"
+      ],
+      "Rutas base": [
+        "apps/api/src/catalogos/actividades-indirectas.controller.ts",
+        "apps/api/src/catalogos/areas.controller.ts",
+        "apps/api/src/catalogos/estandares.controller.ts",
+        "apps/api/src/catalogos/modelos.controller.ts",
+        "apps/api/src/catalogos/subtareas.controller.ts"
+      ],
+      "Entradas": [
+        "apps/api/src/catalogos/actividades-indirectas.controller.ts",
+        "apps/api/src/catalogos/areas.controller.ts",
+        "apps/api/src/catalogos/estandares.controller.ts",
+        "apps/api/src/catalogos/modelos.controller.ts"
+      ],
+      "Salidas": [
+        "apps/api/src/catalogos/subtareas.controller.ts"
+      ],
+      "Control de acceso": [
+        "apps/api/src/auth/guards/roles.guard.ts",
+        "apps/api/src/catalogos/estandares.controller.ts"
+      ],
+      "Dependencias": [
+        "apps/api/src/auth/decorators/roles.decorator.ts",
+        "apps/api/src/auth/guards/jwt-auth.guard.ts",
+        "apps/api/src/auth/guards/roles.guard.ts",
+        "apps/api/src/catalogos/actividades-indirectas.service.ts",
+        "apps/api/src/catalogos/areas.service.ts",
+        "apps/api/src/catalogos/estandares.service.ts",
+        "apps/api/src/catalogos/modelos.service.ts",
+        "apps/api/src/catalogos/subtareas.service.ts"
+      ],
+      "Límites": [
+        "apps/api/src/catalogos/actividades-indirectas.controller.ts",
+        "apps/api/src/catalogos/subtareas.controller.ts"
+      ]
+    },
+    "componentes/empleados-y-sincronizacion-con-vita.md": {
+      "Responsabilidad": [
+        "apps/api/src/empleados/empleados.controller.ts",
+        "apps/api/src/empleados/vita-sync.service.ts"
+      ],
+      "Dónde vive": [
+        "apps/api/src/empleados/empleados.controller.ts",
+        "apps/api/src/empleados/vita-sync.service.ts"
+      ],
+      "Endpoints": [
+        "apps/api/src/empleados/empleados.controller.ts"
+      ],
+      "Entradas": [
+        "apps/api/src/empleados/empleados.controller.ts",
+        "apps/api/src/empleados/vita-sync.service.ts"
+      ],
+      "Salidas": [
+        "apps/api/src/empleados/empleados.controller.ts"
+      ],
+      "Reglas de sincronización": [
+        "apps/api/src/empleados/vita-sync.service.ts"
+      ],
+      "Dependencias": [
+        "apps/api/src/auth/guards/jwt-auth.guard.ts",
+        "apps/api/src/empleados/vita-sync.service.ts"
+      ],
+      "Límites": [
+        "apps/api/src/empleados/vita-sync.service.ts"
+      ]
+    },
+    "componentes/limpieza-programada.md": {
+      "Responsabilidad": [
+        "apps/api/src/limpieza/limpieza.service.ts"
+      ],
+      "Cierre nocturno": [
+        "apps/api/src/asignaciones/asignaciones.service.ts",
+        "apps/api/src/limpieza/limpieza.service.ts"
+      ],
+      "Limpieza bimestral": [
+        "apps/api/src/limpieza/limpieza.service.ts"
+      ],
+      "Entradas y salidas": [
+        "apps/api/src/limpieza/limpieza.service.ts"
+      ],
+      "Dependencias": [
+        "apps/api/src/limpieza/limpieza.service.ts",
+        "apps/api/src/prisma/prisma.service.ts"
+      ],
+      "Dónde vive": [
+        "apps/api/src/limpieza/limpieza.service.ts"
+      ],
+      "Límites": [
+        "apps/api/src/limpieza/limpieza.service.ts",
+        "apps/api/src/metricas/metricas.service.spec.ts",
+        "apps/api/src/rechazos/rechazos.service.spec.ts"
+      ]
+    },
+    "componentes/modelo-de-datos-prisma.md": {
+      "Responsabilidad": [
+        "apps/api/prisma/schema.prisma"
+      ],
+      "Dónde vive": [
+        "apps/api/prisma/migrations/20260219170809_init/migration.sql",
+        "apps/api/prisma/migrations/20260421000000_sprint_abril_2026/migration.sql",
+        "apps/api/prisma/schema.prisma"
+      ],
+      "Entradas": [
+        "apps/api/prisma/schema.prisma"
+      ],
+      "Salidas": [
+        "apps/api/prisma/schema.prisma"
+      ],
+      "Entidades por dominio": [
+        "apps/api/prisma/schema.prisma"
+      ],
+      "Relaciones que fija el esquema": [
+        "apps/api/prisma/schema.prisma"
+      ],
+      "Reglas de borrado": [
+        "apps/api/prisma/migrations/20260219170809_init/migration.sql",
+        "apps/api/prisma/migrations/20260421000000_sprint_abril_2026/migration.sql"
+      ],
+      "Restricciones e índices": [
+        "apps/api/prisma/schema.prisma"
+      ],
+      "Límites": [
+        "apps/api/prisma/schema.prisma"
+      ]
+    },
+    "desarrollo/arrancar.md": {
+      "Requisitos": [
+        "README.md",
+        "infra/docker/Dockerfile",
+        "infra/docker/Dockerfile.web",
+        "package.json"
+      ],
+      "Instalación": [
+        "README.md",
+        "apps/api/prisma/schema.prisma",
+        "apps/api/src/seed.ts",
+        "infra/docker/docker-compose.yml",
+        "package.json"
+      ],
+      "Levantar los servicios": [
+        "apps/web/routes/admin.js",
+        "infra/docker/docker-compose.yml",
+        "package.json"
+      ],
+      "Verificar que arrancó": [
+        "README.md",
+        "apps/web/app.js",
+        "apps/web/routes/admin.js",
+        "infra/docker/docker-compose.yml"
+      ],
+      "Datos de prueba": [
+        "apps/api/src/seed-empleados-test.ts",
+        "apps/api/src/seed.ts",
+        "package.json",
+        "scripts/sql/seed_estandares.sql"
+      ],
+      "Probar por rol": [
+        "apps/api/prisma/schema.prisma"
+      ],
+      "Pruebas automáticas": [
+        "apps/api/jest.config.js",
+        "apps/api/src/metricas/metricas.service.spec.ts",
+        "apps/api/src/rechazos/rechazos.service.spec.ts",
+        "package.json"
+      ],
+      "Comandos de uso frecuente": [
+        "README.md",
+        "scripts/backup_pg.sh",
+        "scripts/restore_pg.sh"
+      ],
+      "Variables de VITA y correo": [
+        "README.md",
+        "apps/api/src/empleados/vita-sync.service.ts"
+      ],
+      "Problemas frecuentes": [
+        "README.md",
+        "infra/docker/docker-compose.yml"
+      ]
+    },
+    "desarrollo/despliegue.md": {
+      "": [
+        "infra/docker/docker-compose.tunnel.yml",
+        "infra/docker/docker-compose.yml"
+      ],
+      "Piezas del despliegue": [
+        "README.md",
+        "apps/web/app.js",
+        "infra/docker/Dockerfile",
+        "infra/docker/Dockerfile.web",
+        "infra/docker/docker-compose.tunnel.yml",
+        "infra/docker/docker-compose.yml",
+        "infra/docker/nginx/nginx.conf",
+        "package.json"
+      ],
+      "Requisitos": [
+        "README.md",
+        "infra/docker/Dockerfile",
+        "infra/docker/Dockerfile.web",
+        "package.json"
+      ],
+      "Primera instalación": [
+        "README.md",
+        "apps/api/src/seed.ts",
+        "infra/docker/docker-compose.tunnel.yml",
+        "infra/docker/docker-compose.yml",
+        "package.json",
+        "pnpm-workspace.yaml",
+        "scripts/sql/seed_estandares.sql"
+      ],
+      "Actualización de código": [
+        "README.md",
+        "package.json",
+        "scripts/deploy_smart.sh"
+      ],
+      "Reconstruir un servicio": [
+        "package.json"
+      ],
+      "Bajar y levantar el stack": [
+        "package.json"
+      ],
+      "Migraciones de base de datos": [
+        "README.md",
+        "infra/docker/Dockerfile",
+        "package.json"
+      ],
+      "Respaldos y restauración": [
+        "README.md",
+        "infra/docker/docker-compose.yml",
+        "package.json",
+        "scripts/backup_pg.sh",
+        "scripts/restore_pg.sh"
+      ],
+      "Puertos y accesos": [
+        "README.md",
+        "infra/docker/docker-compose.yml",
+        "infra/docker/nginx/nginx.conf"
+      ],
+      "Imágenes de build": [
+        "apps/web/app.js",
+        "infra/docker/Dockerfile",
+        "infra/docker/Dockerfile.web"
+      ],
+      "Verificación": [
+        "README.md",
+        "infra/docker/docker-compose.yml",
+        "package.json"
+      ],
+      "Desarrollo local": [
+        "package.json"
+      ]
+    },
+    "desarrollo/flujos.md": {
+      "Capas que intervienen": [
+        "apps/api/prisma/schema.prisma",
+        "apps/api/src/app.module.ts",
+        "apps/api/src/asignaciones/asignaciones.controller.ts",
+        "apps/api/src/asignaciones/asignaciones.module.ts",
+        "apps/api/src/asignaciones/asignaciones.service.ts",
+        "apps/api/src/auditoria/auditoria.interceptor.ts",
+        "apps/api/src/auth/decorators/roles.decorator.ts",
+        "apps/api/src/auth/guards/jwt-auth.guard.ts",
+        "apps/api/src/auth/guards/roles.guard.ts",
+        "apps/web/middleware/auth.js",
+        "apps/web/routes/admin.js",
+        "apps/web/routes/auth.js",
+        "apps/web/routes/consultor.js",
+        "apps/web/routes/encargado.js",
+        "packages/shared/src/index.ts"
+      ],
+      "Agregar una funcionalidad": [
+        "apps/api/prisma/schema.prisma",
+        "apps/api/src/app.module.ts",
+        "apps/api/src/auth/decorators/roles.decorator.ts",
+        "apps/api/src/auth/guards/jwt-auth.guard.ts",
+        "apps/api/src/auth/guards/roles.guard.ts"
+      ],
+      "Agregar o cambiar un endpoint": [
+        "apps/api/src/auditoria/auditoria.interceptor.ts",
+        "apps/api/src/auth/decorators/roles.decorator.ts",
+        "apps/api/src/catalogos/areas.controller.ts"
+      ],
+      "Agregar o cambiar una entidad": [
+        "apps/api/prisma/schema.prisma",
+        "apps/api/src/seed-empleados-test.ts",
+        "apps/api/src/seed.ts",
+        "packages/shared/src/index.ts",
+        "scripts/sql/seed_estandares.sql"
+      ],
+      "Cambiar una tarea programada": [
+        "apps/api/src/empleados/vita-sync.service.ts",
+        "apps/api/src/limpieza/limpieza.service.ts"
+      ],
+      "Pruebas": [
+        "apps/api/jest.config.js",
+        "apps/api/src/metricas/metricas.service.spec.ts",
+        "apps/api/src/rechazos/rechazos.service.spec.ts"
+      ],
+      "Llevar un cambio a producción": [
+        "scripts/deploy_smart.sh"
+      ]
+    },
+    "estado.md": {},
+    "producto/funcionalidades/administracion-de-usuarios.md": {
+      "Qué hace": [
+        "apps/api/src/usuarios/usuarios.controller.ts",
+        "apps/web/routes/admin.js"
+      ],
+      "Casos de uso": [
+        "apps/api/src/usuarios/usuarios.controller.ts",
+        "apps/api/src/usuarios/usuarios.service.ts",
+        "apps/web/routes/admin.js",
+        "apps/web/views/admin/usuarios/index.ejs"
+      ],
+      "Reglas": [
+        "apps/api/src/usuarios/dto/create-usuario.dto.ts",
+        "apps/api/src/usuarios/dto/update-usuario.dto.ts",
+        "apps/api/src/usuarios/usuarios.controller.ts",
+        "apps/api/src/usuarios/usuarios.service.ts",
+        "apps/web/routes/admin.js"
+      ],
+      "Dónde vive en cada capa": [
+        "apps/api/src/usuarios/dto/create-usuario.dto.ts",
+        "apps/api/src/usuarios/dto/update-usuario.dto.ts",
+        "apps/api/src/usuarios/usuarios.controller.ts",
+        "apps/api/src/usuarios/usuarios.service.ts",
+        "apps/web/public/js/usuarios-form-alerts.js",
+        "apps/web/public/js/usuarios.js",
+        "apps/web/routes/admin.js",
+        "apps/web/views/admin/usuarios/form.ejs",
+        "apps/web/views/admin/usuarios/index.ejs"
+      ],
+      "Límites": [
+        "apps/api/src/usuarios/usuarios.controller.ts",
+        "apps/web/routes/admin.js"
+      ]
+    },
+    "producto/funcionalidades/asignacion-de-actividades-por-escaneo-qr.md": {
+      "Qué hace": [
+        "apps/api/src/asignaciones/asignaciones.controller.ts",
+        "apps/web/routes/encargado.js",
+        "apps/web/views/encargado/asignar.ejs"
+      ],
+      "Actores": [
+        "apps/api/src/asignaciones/asignaciones.controller.ts",
+        "apps/web/routes/encargado.js"
+      ],
+      "Casos de uso": [
+        "apps/api/src/asignaciones/asignaciones.controller.ts",
+        "apps/web/routes/encargado.js"
+      ],
+      "Reglas de negocio": [
+        "apps/api/src/asignaciones/asignaciones.controller.ts",
+        "apps/api/src/asignaciones/asignaciones.service.ts",
+        "apps/api/src/asignaciones/dto/scan-qr.dto.ts",
+        "apps/web/routes/encargado.js"
+      ],
+      "Dónde vive en cada capa": [
+        "apps/api/src/asignaciones/asignaciones.controller.ts",
+        "apps/api/src/asignaciones/asignaciones.service.ts",
+        "apps/api/src/asignaciones/dto/scan-qr.dto.ts",
+        "apps/api/src/empleados/empleados.service.ts",
+        "apps/api/src/limpieza/limpieza.service.ts",
+        "apps/web/routes/encargado.js",
+        "apps/web/views/encargado/asignar.ejs"
+      ],
+      "Límites": [
+        "apps/web/routes/encargado.js"
+      ]
+    },
+    "producto/funcionalidades/captura-de-produccion-y-registro-de-rechazos.md": {
+      "Casos de uso": [
+        "apps/api/src/capturas/capturas.controller.ts",
+        "apps/api/src/capturas/capturas.service.ts",
+        "apps/api/src/rechazos/rechazos.controller.ts",
+        "apps/web/routes/encargado.js"
+      ],
+      "Reglas": [
+        "apps/api/src/capturas/capturas.controller.ts",
+        "apps/api/src/rechazos/rechazos.controller.ts",
+        "apps/web/routes/encargado.js"
+      ],
+      "Dónde vive cada parte": [
+        "apps/api/src/capturas/capturas.controller.ts",
+        "apps/api/src/capturas/capturas.service.ts",
+        "apps/api/src/capturas/dto/create-captura.dto.ts",
+        "apps/api/src/rechazos/rechazos.controller.ts",
+        "apps/api/src/rechazos/rechazos.service.ts",
+        "apps/web/routes/encargado.js"
+      ]
+    },
+    "producto/funcionalidades/consulta-de-auditoria.md": {
+      "Qué hace": [
+        "apps/api/src/auditoria/auditoria.controller.ts",
+        "apps/api/src/auditoria/auditoria.interceptor.ts",
+        "apps/web/views/admin/auditoria.ejs"
+      ],
+      "Casos de uso": [
+        "apps/api/src/auditoria/auditoria.controller.ts",
+        "apps/api/src/auditoria/auditoria.interceptor.ts"
+      ],
+      "Reglas de negocio": [
+        "apps/api/src/auditoria/auditoria.controller.ts",
+        "apps/api/src/auditoria/auditoria.interceptor.ts"
+      ],
+      "Dónde vive en cada capa": [
+        "apps/api/src/auditoria/auditoria.controller.ts",
+        "apps/api/src/auditoria/auditoria.interceptor.ts",
+        "apps/api/src/auditoria/auditoria.service.ts",
+        "apps/web/views/admin/auditoria.ejs"
+      ],
+      "Límites": [
+        "apps/api/src/auditoria/auditoria.controller.ts",
+        "apps/api/src/auditoria/auditoria.interceptor.ts"
+      ],
+      "Seguridad": [
+        "apps/api/src/auditoria/auditoria.controller.ts"
+      ]
+    },
+    "producto/funcionalidades/gestion-de-empleados-y-codigos-qr.md": {
+      "Qué hace": [
+        "apps/web/routes/admin.js"
+      ],
+      "Acceso y mecanismo": [
+        "apps/api/src/auth/guards/jwt-auth.guard.ts",
+        "apps/api/src/empleados/empleados.controller.ts",
+        "apps/web/routes/admin.js"
+      ],
+      "Casos de uso": [
+        "apps/api/src/empleados/empleados.controller.ts",
+        "apps/api/src/empleados/vita-sync.service.ts",
+        "apps/web/routes/admin.js",
+        "apps/web/views/admin/empleados/detalle.ejs",
+        "apps/web/views/admin/empleados/index.ejs",
+        "apps/web/views/admin/empleados/print-sheet.ejs"
+      ],
+      "Reglas": [
+        "apps/api/src/empleados/empleados.controller.ts",
+        "apps/api/src/empleados/vita-sync.service.ts",
+        "apps/web/routes/admin.js"
+      ],
+      "Dónde vive cada capa": [
+        "apps/api/src/auth/guards/jwt-auth.guard.ts",
+        "apps/api/src/empleados/empleados.controller.ts",
+        "apps/api/src/empleados/vita-sync.service.ts",
+        "apps/api/src/seed-empleados-test.ts",
+        "apps/web/public/js/empleados.js",
+        "apps/web/routes/admin.js",
+        "apps/web/views/admin/empleados/detalle.ejs",
+        "apps/web/views/admin/empleados/index.ejs",
+        "apps/web/views/admin/empleados/print-sheet.ejs"
+      ],
+      "Límites": [
+        "apps/api/src/empleados/vita-sync.service.ts",
+        "apps/web/routes/admin.js"
+      ]
+    },
+    "producto/funcionalidades/inicio-y-cierre-de-sesion.md": {
+      "Qué hace": [
+        "apps/api/src/auth/auth.controller.ts",
+        "apps/web/middleware/auth.js",
+        "apps/web/routes/auth.js"
+      ],
+      "Casos de uso": [
+        "apps/api/src/auth/auth.controller.ts",
+        "apps/api/src/auth/auth.service.ts",
+        "apps/api/src/auth/dto/login.dto.ts",
+        "apps/web/middleware/auth.js",
+        "apps/web/routes/auth.js"
+      ],
+      "Reglas": [
+        "apps/api/src/auth/auth.controller.ts",
+        "apps/api/src/auth/auth.service.ts",
+        "apps/web/middleware/auth.js",
+        "apps/web/routes/auth.js"
+      ],
+      "Mensajes al usuario": [
+        "apps/api/src/auth/auth.service.ts",
+        "apps/web/routes/auth.js"
+      ],
+      "Dónde vive en cada capa": [
+        "apps/api/src/auth/auth.controller.ts",
+        "apps/api/src/auth/auth.service.ts",
+        "apps/api/src/auth/dto/login.dto.ts",
+        "apps/web/middleware/auth.js",
+        "apps/web/routes/auth.js",
+        "apps/web/views/auth/login.ejs"
+      ],
+      "Mecanismo de sesión y tokens": [
+        "apps/api/src/auth/auth.controller.ts",
+        "apps/api/src/auth/auth.service.ts",
+        "apps/web/routes/auth.js"
+      ],
+      "Límites": [
+        "apps/api/src/auth/auth.service.ts",
+        "apps/web/middleware/auth.js",
+        "apps/web/routes/auth.js"
+      ]
+    },
+    "producto/funcionalidades/mantenimiento-de-catalogos.md": {
+      "Qué hace": [
+        "apps/web/routes/admin.js"
+      ],
+      "Casos de uso": [
+        "apps/api/src/catalogos/actividades-indirectas.controller.ts",
+        "apps/api/src/catalogos/areas.controller.ts",
+        "apps/api/src/catalogos/estandares.controller.ts",
+        "apps/api/src/catalogos/subtareas.controller.ts",
+        "apps/web/routes/admin.js"
+      ],
+      "Reglas": [
+        "apps/api/src/catalogos/actividades-indirectas.controller.ts",
+        "apps/api/src/catalogos/areas.controller.ts",
+        "apps/api/src/catalogos/estandares.controller.ts",
+        "apps/api/src/catalogos/modelos.controller.ts",
+        "apps/api/src/catalogos/subtareas.controller.ts",
+        "apps/web/routes/admin.js"
+      ],
+      "Dónde vive en cada capa": [
+        "apps/api/src/auth/decorators/roles.decorator.ts",
+        "apps/api/src/auth/guards/jwt-auth.guard.ts",
+        "apps/api/src/auth/guards/roles.guard.ts",
+        "apps/api/src/catalogos/actividades-indirectas.controller.ts",
+        "apps/api/src/catalogos/actividades-indirectas.service.ts",
+        "apps/api/src/catalogos/areas.controller.ts",
+        "apps/api/src/catalogos/areas.service.ts",
+        "apps/api/src/catalogos/estandares.controller.ts",
+        "apps/api/src/catalogos/estandares.service.ts",
+        "apps/api/src/catalogos/modelos.controller.ts",
+        "apps/api/src/catalogos/modelos.service.ts",
+        "apps/api/src/catalogos/subtareas.controller.ts",
+        "apps/api/src/catalogos/subtareas.service.ts",
+        "apps/web/routes/admin.js",
+        "apps/web/views/admin/catalogos/actividades-indirectas.ejs",
+        "apps/web/views/admin/catalogos/areas.ejs",
+        "apps/web/views/admin/catalogos/estandares.ejs",
+        "apps/web/views/admin/catalogos/modelos.ejs",
+        "apps/web/views/admin/catalogos/subtareas.ejs"
+      ]
+    },
+    "producto/funcionalidades/tableros-de-metricas-y-consulta-historica.md": {
+      "Qué hace": [
+        "apps/web/routes/consultor.js",
+        "apps/web/views/admin/dashboard.ejs",
+        "apps/web/views/consultor/dashboard.ejs",
+        "apps/web/views/consultor/historico.ejs",
+        "apps/web/views/encargado/dashboard.ejs"
+      ],
+      "Roles y acceso": [
+        "apps/api/src/metricas/metricas.controller.ts",
+        "apps/web/routes/consultor.js"
+      ],
+      "Casos de uso": [
+        "apps/api/src/auth/guards/jwt-auth.guard.ts",
+        "apps/api/src/metricas/metricas.controller.ts",
+        "apps/web/routes/consultor.js"
+      ],
+      "Reglas": [
+        "apps/api/src/auth/guards/jwt-auth.guard.ts",
+        "apps/api/src/metricas/metricas.controller.ts",
+        "apps/web/routes/consultor.js"
+      ],
+      "Dónde vive cada capa": [
+        "apps/api/src/auth/guards/jwt-auth.guard.ts",
+        "apps/api/src/metricas/metricas-sse.service.ts",
+        "apps/api/src/metricas/metricas.controller.ts",
+        "apps/api/src/metricas/metricas.service.ts",
+        "apps/web/middleware/auth.js",
+        "apps/web/routes/consultor.js",
+        "apps/web/views/consultor/dashboard.ejs",
+        "apps/web/views/consultor/historico.ejs"
+      ],
+      "Límites": [
+        "apps/api/src/metricas/metricas.controller.ts",
+        "apps/web/routes/consultor.js"
+      ]
+    },
+    "producto/manuales/admin.md": {
+      "Pantallas del rol ADMIN": [
+        "apps/web/routes/admin.js",
+        "apps/web/views/admin/auditoria.ejs",
+        "apps/web/views/admin/catalogos/actividades-indirectas.ejs",
+        "apps/web/views/admin/catalogos/areas.ejs",
+        "apps/web/views/admin/catalogos/estandares.ejs",
+        "apps/web/views/admin/catalogos/modelos.ejs",
+        "apps/web/views/admin/catalogos/subtareas.ejs",
+        "apps/web/views/admin/dashboard.ejs",
+        "apps/web/views/admin/empleados/detalle.ejs",
+        "apps/web/views/admin/empleados/index.ejs",
+        "apps/web/views/admin/empleados/print-sheet.ejs",
+        "apps/web/views/admin/usuarios/form.ejs",
+        "apps/web/views/admin/usuarios/index.ejs"
+      ],
+      "Iniciar y cerrar sesión": [
+        "apps/web/routes/auth.js"
+      ],
+      "Revisar el tablero": [
+        "apps/web/routes/admin.js"
+      ],
+      "Administrar usuarios": [
+        "apps/api/src/usuarios/usuarios.controller.ts",
+        "apps/web/routes/admin.js"
+      ],
+      "Consultar empleados y su detalle": [
+        "apps/web/routes/admin.js"
+      ],
+      "Sincronizar empleados desde VITA": [
+        "apps/api/src/empleados/empleados.controller.ts",
+        "apps/web/routes/admin.js"
+      ],
+      "Imprimir hojas de códigos QR": [
+        "apps/web/routes/admin.js"
+      ],
+      "Descargar el QR de un empleado": [
+        "apps/web/routes/admin.js"
+      ],
+      "Enviar el QR por correo": [
+        "apps/api/src/empleados/empleados.controller.ts",
+        "apps/web/routes/admin.js"
+      ],
+      "Mantener los catálogos": [
+        "apps/api/src/catalogos/actividades-indirectas.controller.ts",
+        "apps/api/src/catalogos/areas.controller.ts",
+        "apps/api/src/catalogos/estandares.controller.ts",
+        "apps/web/routes/admin.js"
+      ],
+      "Consultar la auditoría": [
+        "apps/api/src/auditoria/auditoria.controller.ts"
+      ],
+      "Usar las pantallas de encargado y consultor": [
+        "apps/web/routes/consultor.js",
+        "apps/web/routes/encargado.js"
+      ],
+      "Pantallas de error": [
+        "apps/web/views/errors/403.ejs",
+        "apps/web/views/errors/404.ejs",
+        "apps/web/views/errors/500.ejs"
+      ]
+    },
+    "producto/manuales/consultor.md": {
+      "": [
+        "apps/web/routes/consultor.js"
+      ],
+      "Qué puede ver el rol CONSULTOR": [
+        "apps/web/routes/consultor.js"
+      ],
+      "Iniciar sesión": [
+        "apps/web/routes/auth.js",
+        "apps/web/views/auth/login.ejs"
+      ],
+      "Ver el panel del día": [
+        "apps/web/routes/consultor.js"
+      ],
+      "Consultar el histórico": [
+        "apps/api/src/metricas/metricas.controller.ts",
+        "apps/web/routes/consultor.js"
+      ],
+      "Cerrar sesión": [
+        "apps/web/routes/auth.js"
+      ],
+      "Errores frecuentes": [
+        "apps/web/routes/admin.js",
+        "apps/web/routes/auth.js",
+        "apps/web/routes/consultor.js",
+        "apps/web/routes/encargado.js"
+      ]
+    },
+    "producto/manuales/encargado.md": {
+      "Alcance del rol": [
+        "apps/web/routes/admin.js",
+        "apps/web/routes/consultor.js",
+        "apps/web/routes/encargado.js"
+      ],
+      "Inicio y cierre de sesión": [
+        "apps/web/routes/auth.js"
+      ],
+      "Tarea 1: Consultar el tablero del área": [
+        "apps/web/routes/encargado.js"
+      ],
+      "Tarea 2: Asignar una actividad por escaneo QR": [
+        "apps/api/src/asignaciones/asignaciones.controller.ts",
+        "apps/web/routes/encargado.js"
+      ],
+      "Tarea 3: Finalizar una asignación": [
+        "apps/api/src/asignaciones/asignaciones.controller.ts",
+        "apps/web/routes/encargado.js"
+      ],
+      "Tarea 4: Registrar una captura de producción": [
+        "apps/web/routes/encargado.js"
+      ],
+      "Tarea 5: Registrar un rechazo": [
+        "apps/api/src/rechazos/rechazos.controller.ts",
+        "apps/web/routes/encargado.js"
+      ],
+      "Mensajes de error y de éxito": [
+        "apps/web/routes/encargado.js"
+      ]
+    },
+    "producto/que-es.md": {
+      "": [
+        "README.md"
+      ],
+      "Problema": [
+        "README.md"
+      ],
+      "Usuarios": [
+        "apps/api/prisma/schema.prisma",
+        "apps/web/routes/consultor.js"
+      ],
+      "Alcance": [
+        "README.md",
+        "apps/api/src/empleados/empleados.controller.ts",
+        "apps/api/src/empleados/vita-sync.service.ts"
+      ],
+      "Glosario": [
+        "README.md",
+        "scripts/sql/seed_estandares.sql"
+      ]
+    },
+    "producto/roles.md": {
+      "": [
+        "apps/api/prisma/schema.prisma"
+      ]
+    },
+    "referencia/configuracion.md": {
+      "": [
+        "apps/api/src/app.module.ts",
+        "apps/api/src/empleados/empleados.service.ts",
+        "apps/web/app.js",
+        "apps/web/routes/admin.js",
+        "apps/web/routes/auth.js",
+        "apps/web/routes/consultor.js"
+      ]
+    },
+    "referencia/endpoints.md": {
+      "": [
+        "apps/web/routes/admin.js",
+        "apps/web/routes/auth.js",
+        "apps/web/routes/consultor.js",
+        "apps/web/routes/encargado.js"
+      ]
+    },
+    "referencia/entidades.md": {
+      "MeroActividadIndirecta": [
+        "apps/api/prisma/schema.prisma"
+      ],
+      "MeroArea": [
+        "apps/api/prisma/schema.prisma"
+      ],
+      "MeroAsignacion": [
+        "apps/api/prisma/schema.prisma"
+      ],
+      "MeroAuditoria": [
+        "apps/api/prisma/schema.prisma"
+      ],
+      "MeroCaptura": [
+        "apps/api/prisma/schema.prisma"
+      ],
+      "MeroEmpleado": [
+        "apps/api/prisma/schema.prisma"
+      ],
+      "MeroEstandar": [
+        "apps/api/prisma/schema.prisma"
+      ],
+      "MeroModelo": [
+        "apps/api/prisma/schema.prisma"
+      ],
+      "MeroRechazo": [
+        "apps/api/prisma/schema.prisma"
+      ],
+      "MeroResumenBimestral": [
+        "apps/api/prisma/schema.prisma"
+      ],
+      "MeroSubtarea": [
+        "apps/api/prisma/schema.prisma"
+      ],
+      "MeroUsuario": [
+        "apps/api/prisma/schema.prisma"
+      ],
+      "Enumeraciones": [
+        "apps/api/prisma/schema.prisma"
+      ]
+    },
+    "referencia/tareas.md": {
+      "": [
+        "apps/api/src/empleados/vita-sync.service.ts",
+        "apps/api/src/limpieza/limpieza.service.ts"
+      ]
+    },
+    "verdad/errores-conocidos.md": {
+      "": [
+        "apps/api/src/seed.ts",
+        "apps/api/src/usuarios/usuarios.service.ts"
+      ]
+    },
+    "verdad/estado-real.md": {
+      "Código sin uso": [
+        "apps/web/views/usuarios.js",
+        "packages/shared/src/constants/horarios.ts",
+        "packages/shared/src/constants/index.ts",
+        "packages/shared/src/types/asignacion.dto.ts",
+        "packages/shared/src/types/captura.dto.ts",
+        "packages/shared/src/types/empleado.dto.ts",
+        "packages/shared/src/types/estandar.dto.ts",
+        "packages/shared/src/types/index.ts",
+        "packages/shared/src/types/metrica.dto.ts",
+        "packages/shared/src/types/role.enum.ts"
+      ],
+      "Documentación previa que no coincide con el código": [
+        "README.md",
+        "apps/api/src/asignaciones/asignaciones.service.ts",
+        "apps/api/src/empleados/vita-sync.service.ts",
+        "apps/api/src/rechazos/rechazos.controller.ts",
+        "apps/api/src/schema_notes.txt",
+        "apps/web/routes/encargado.js",
+        "packages/shared/src/constants/horarios.ts",
+        "packages/shared/src/index.ts",
+        "packages/shared/src/types/index.ts"
+      ]
+    },
+    "verdad/limitaciones.md": {
+      "": [
+        "apps/api/src/auditoria/auditoria.controller.ts",
+        "apps/api/src/auditoria/auditoria.interceptor.ts",
+        "apps/api/src/auth/auth.controller.ts",
+        "apps/api/src/auth/auth.service.ts",
+        "apps/api/src/capturas/capturas.controller.ts",
+        "apps/api/src/catalogos/actividades-indirectas.controller.ts",
+        "apps/api/src/catalogos/areas.controller.ts",
+        "apps/api/src/catalogos/estandares.controller.ts",
+        "apps/api/src/empleados/empleados.controller.ts",
+        "apps/api/src/empleados/vita-sync.service.ts",
+        "apps/api/src/rechazos/rechazos.controller.ts",
+        "apps/api/src/usuarios/usuarios.controller.ts",
+        "apps/web/routes/admin.js",
+        "apps/web/routes/auth.js",
+        "apps/web/routes/encargado.js"
+      ]
+    }
+  },
+  "archivos": [
+    "docs/.autorepo/manifiesto.json",
+    "docs/.sync.json",
+    "docs/README.md",
+    "docs/arquitectura/contenedores.md",
+    "docs/arquitectura/contexto.md",
+    "docs/arquitectura/datos.md",
+    "docs/arquitectura/transversales.md",
+    "docs/componentes/api-principal-nestjs.md",
+    "docs/componentes/aplicacion-web-express-y-ejs.md",
+    "docs/componentes/asignaciones.md",
+    "docs/componentes/auditoria.md",
+    "docs/componentes/autenticacion-y-autorizacion.md",
+    "docs/componentes/capturas-y-rechazos.md",
+    "docs/componentes/catalogos.md",
+    "docs/componentes/empleados-y-sincronizacion-con-vita.md",
+    "docs/componentes/limpieza-programada.md",
+    "docs/componentes/modelo-de-datos-prisma.md",
+    "docs/desarrollo/arrancar.md",
+    "docs/desarrollo/despliegue.md",
+    "docs/desarrollo/flujos.md",
+    "docs/documento.yml",
+    "docs/estado.md",
+    "docs/producto/funcionalidades/administracion-de-usuarios.md",
+    "docs/producto/funcionalidades/asignacion-de-actividades-por-escaneo-qr.md",
+    "docs/producto/funcionalidades/captura-de-produccion-y-registro-de-rechazos.md",
+    "docs/producto/funcionalidades/consulta-de-auditoria.md",
+    "docs/producto/funcionalidades/gestion-de-empleados-y-codigos-qr.md",
+    "docs/producto/funcionalidades/inicio-y-cierre-de-sesion.md",
+    "docs/producto/funcionalidades/mantenimiento-de-catalogos.md",
+    "docs/producto/funcionalidades/tableros-de-metricas-y-consulta-historica.md",
+    "docs/producto/manuales/admin.md",
+    "docs/producto/manuales/consultor.md",
+    "docs/producto/manuales/encargado.md",
+    "docs/producto/que-es.md",
+    "docs/producto/roles.md",
+    "docs/referencia/configuracion.md",
+    "docs/referencia/endpoints.md",
+    "docs/referencia/entidades.md",
+    "docs/referencia/tareas.md",
+    "docs/verdad/errores-conocidos.md",
+    "docs/verdad/estado-real.md",
+    "docs/verdad/limitaciones.md"
+  ]
+}
